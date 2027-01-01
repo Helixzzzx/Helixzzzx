@@ -2,6 +2,7 @@
 
 <!--
 **Helixzzzx/Helixzzzx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Helix, a Cybersecurity student based in Poland.
 
 Here are some ideas to get you started:
 
