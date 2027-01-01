@@ -1,17 +1,31 @@
 ## Hi there 👋
 
-<!--
-**Helixzzzx/Helixzzzx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-I'm Helix, a Cybersecurity student based in Poland.
+I'm Helix, a cybersecurity student based in Poland
 
-Here are some ideas to get you started:
+I mostly works on networks, SOC operations, detection engineering and SIEM.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This is a fresh profile where I'll be uploading smaller projects, lab experiments and things I'm currently working on, such as:
+
+🌐 Network traffic analysis
+
+🔎 Detection rules and log analysis
+
+📊 SIEM setups and dashboards
+
+Tools & Tech
+-
+Systems: Ubuntu Server, Arch Linux, SSH
+
+Networking: Wireshark, Nmap
+
+SIEM: Splunk, Wazuh, Elastic
+
+Detection: Sigma, Suricata, YARA
+
+📫 How to reach me
+-
+✉️ Email: h3l1x@tutamail.com
+
+💼 LinkedIn: Soon...
+
+🐙 GitHub: @Helixzzzx
