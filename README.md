@@ -12,20 +12,23 @@ This is a fresh profile where I'll be uploading smaller projects, lab experiment
 
 📊 SIEM setups and dashboards
 
-Tools & Tech
--
-Systems: Ubuntu Server, Arch Linux, SSH
+---
 
-Networking: Wireshark, Nmap
+### Tools & Tech
 
-SIEM: Splunk, Wazuh, Elastic
+- Systems: Ubuntu Server, Arch Linux, SSH
 
-Detection: Sigma, Suricata, YARA
+- Networking: Wireshark, Nmap
+
+- SIEM: Splunk, Wazuh, Elastic
+
+- Detection: Sigma, Suricata, YARA
 
 📫 How to reach me
 -
-✉️ Email: h3l1x@tutamail.com
 
-💼 LinkedIn: Soon...
+- ✉️ Email: h3l1x@tutamail.com
 
-🐙 GitHub: @Helixzzzx
+- 💼 LinkedIn: Soon...
+
+- 🐙 GitHub: @Helixzzzx
