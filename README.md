@@ -16,7 +16,7 @@ This is a fresh profile where I'll be uploading smaller projects, lab experiment
 
 ### Tools & Tech
 
-- Systems: Ubuntu Server, Arch Linux, SSH
+- Systems: Ubuntu Server, Arch Linux, Kali Linux, SSH
 
 - Networking: Wireshark, Nmap
 
@@ -28,7 +28,5 @@ This is a fresh profile where I'll be uploading smaller projects, lab experiment
 -
 
 - ✉️ Email: h3l1x@tutamail.com
-
-- 💼 LinkedIn: Soon...
 
 - 🐙 GitHub: @Helixzzzx
